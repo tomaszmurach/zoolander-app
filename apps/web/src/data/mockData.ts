@@ -467,7 +467,7 @@ export const PROMOTED_PRODUCTS = PRODUCTS.filter(isOnPromotion);
 /* -------------------------------------------------------------------------- */
 
 export const PROMO_CODES: Record<string, { percentOff: number; label: string }> = {
-  ZOO2026: { percentOff: 10, label: "Rabat 10% na całe zamówienie" },
+  ZOO2026: { percentOff: 10, label: "Rabat 10% na produkty" },
 };
 
 export type DeliveryMethodId = "zwierzakomat" | "odbior-w-sklepie" | "dostawa-do-mieszkania";

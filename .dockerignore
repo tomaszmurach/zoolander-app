@@ -19,5 +19,4 @@ Dockerfile
 docker-compose.yml
 Caddyfile
 .env.example
-CLAUDE.md
-DEPLOY.md
+README.md
