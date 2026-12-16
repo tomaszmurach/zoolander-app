@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Poidło automatyczne, 500 ml">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DCE7EC"/>
+      <stop offset="0.35" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CFDCE3"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFDCE8"/>
+      <stop offset="1" stop-color="#9CC5D6"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C858F"/>
+      <stop offset="0.45" stop-color="#C3C9CF"/>
+      <stop offset="1" stop-color="#6A737D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="540" rx="120" ry="14" fill="#1A1D21" opacity="0.1"/>
+
+  <!-- wall bracket -->
+  <rect x="470" y="170" width="16" height="200" rx="6" fill="#1A1D21"/>
+  <rect x="440" y="200" width="46" height="14" rx="5" fill="#343A42"/>
+  <rect x="440" y="330" width="46" height="14" rx="5" fill="#343A42"/>
+
+  <!-- bottle -->
+  <rect x="340" y="90" width="120" height="330" rx="46" fill="url(#glass)" stroke="#C3CFD6" stroke-width="3"/>
+  <rect x="345" y="190" width="110" height="226" rx="40" fill="url(#water)" opacity="0.85"/>
+  <path d="M362 130 V390" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <!-- measuring marks -->
+  <g stroke="#7C9AA8" stroke-width="2"><path d="M430 240h16M436 270h10M430 300h16M436 330h10M430 360h16"/></g>
+  <text x="400" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#525866">500 ml</text>
+
+  <!-- cap + spout -->
+  <rect x="352" y="414" width="96" height="44" rx="8" fill="#1A1D21"/>
+  <path d="M370 420v32M386 420v32M402 420v32M418 420v32M434 420v32" stroke="#343A42" stroke-width="4"/>
+  <rect x="388" y="458" width="24" height="64" rx="5" fill="url(#steel)"/>
+  <circle cx="400" cy="526" r="10" fill="#9AA3AD"/>
+  <!-- water drop -->
+  <path d="M400 544 C394 554 394 562 400 564 C406 562 406 554 400 544 Z" fill="#9CC5D6"/>
+  <!-- status LED -->
+  <circle cx="478" cy="270" r="5" fill="#22C55E"/>
+</svg>

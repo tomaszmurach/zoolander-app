@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import "@zoolander/ui/theme.css";
+
+/* Scan the shared UI package for class names. */
+@source "../../../../packages/ui/src";
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  html,
+  body {
+    /* Guard against accidental horizontal scroll on 390px viewports (clip keeps sticky working). */
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-charcoal);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline-color: var(--color-charcoal);
+  }
+}

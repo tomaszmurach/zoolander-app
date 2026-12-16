@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pasta do zębów dla psa, 200 ml">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F3F3F1"/>
+      <stop offset="1" stop-color="#DCDDE0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="410" cy="430" rx="250" ry="18" fill="#1A1D21" opacity="0.1"/>
+
+  <g transform="rotate(-8 400 300)">
+    <!-- crimped end -->
+    <rect x="168" y="212" width="30" height="176" rx="3" fill="#DCDDE0"/>
+    <g stroke="#C4C7CC" stroke-width="2"><path d="M168 226h30M168 242h30M168 258h30M168 274h30M168 290h30M168 306h30M168 322h30M168 338h30M168 354h30M168 370h30"/></g>
+    <!-- body -->
+    <path d="M198 214 L548 244 Q566 246 566 264 V336 Q566 354 548 356 L198 386 Z" fill="url(#tube)" stroke="#E4E6EA" stroke-width="2"/>
+    <!-- charcoal label band -->
+    <path d="M262 220 L480 238 V362 L262 380 Z" fill="#1A1D21"/>
+    <text x="370" y="286" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" letter-spacing="4" fill="#E6DEC8">ZOOLANDER</text>
+    <text x="370" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">Pasta do zębów</text>
+    <text x="370" y="342" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E6DEC8">dla psa · mięta · 200 ml</text>
+    <!-- mint leaf accent -->
+    <path d="M510 300 C510 280 528 268 546 270 C546 290 530 302 510 300 Z" fill="#22C55E" opacity="0.85"/>
+    <!-- neck + cap -->
+    <rect x="566" y="272" width="22" height="56" fill="#C9CCD1"/>
+    <rect x="588" y="258" width="70" height="84" rx="12" fill="#1A1D21"/>
+    <g stroke="#343A42" stroke-width="4"><path d="M602 264v72M616 264v72M630 264v72M644 264v72"/></g>
+  </g>
+</svg>

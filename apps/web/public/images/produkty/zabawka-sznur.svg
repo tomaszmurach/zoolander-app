@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Zabawka sznur, rozmiar M">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="440" rx="250" ry="20" fill="#1A1D21" opacity="0.1"/>
+
+  <!-- rope body (twisted look: base + diagonal stripes) -->
+  <path id="rope" d="M238 330 C320 270 480 390 562 330" fill="none" stroke="#E6DEC8" stroke-width="44" stroke-linecap="round"/>
+  <path d="M238 330 C320 270 480 390 562 330" fill="none" stroke="#343A42" stroke-width="44" stroke-dasharray="12 16" stroke-linecap="butt"/>
+  <path d="M238 330 C320 270 480 390 562 330" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="8" transform="translate(0 -12)"/>
+
+  <!-- fringe tails -->
+  <g stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M196 318 C170 300 150 296 128 300" stroke="#E6DEC8"/>
+    <path d="M194 332 C168 330 146 336 124 348" stroke="#343A42"/>
+    <path d="M198 346 C176 356 160 372 146 390" stroke="#E6DEC8"/>
+    <path d="M200 306 C186 286 172 274 152 264" stroke="#343A42"/>
+    <path d="M604 318 C630 300 650 296 672 300" stroke="#343A42"/>
+    <path d="M606 332 C632 330 654 336 676 348" stroke="#E6DEC8"/>
+    <path d="M602 346 C624 356 640 372 654 390" stroke="#343A42"/>
+    <path d="M600 306 C614 286 628 274 648 264" stroke="#E6DEC8"/>
+  </g>
+
+  <!-- knots -->
+  <g>
+    <circle cx="222" cy="328" r="48" fill="#E6DEC8" stroke="#C9BF9F" stroke-width="3"/>
+    <path d="M190 300 C210 330 236 344 262 340 M186 330 C204 352 232 366 258 360 M200 290 C222 300 244 316 262 314" fill="none" stroke="#343A42" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="578" cy="328" r="48" fill="#E6DEC8" stroke="#C9BF9F" stroke-width="3"/>
+    <path d="M546 300 C566 330 592 344 618 340 M542 330 C560 352 588 366 614 360 M556 290 C578 300 600 316 618 314" fill="none" stroke="#343A42" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- size tag -->
+  <path d="M400 330 L400 236" stroke="#525866" stroke-width="2"/>
+  <circle cx="400" cy="204" r="34" fill="#1A1D21"/>
+  <circle cx="400" cy="178" r="5" fill="#EFEEEA"/>
+  <text x="400" y="218" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" fill="#E6DEC8">M</text>
+</svg>

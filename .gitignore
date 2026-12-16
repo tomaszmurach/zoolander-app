@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# turbo
+.turbo/
+
+# env
+.env
+.env*.local
+
+# testing / screenshots
+coverage/
+playwright-report/
+test-results/
+
+# misc
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json

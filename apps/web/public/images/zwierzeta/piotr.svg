@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Piotr — gołąb ozdobny w wolierze">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A3F46"/>
+      <stop offset="0.55" stop-color="#2A2E34"/>
+      <stop offset="1" stop-color="#1A1D21"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0" stop-color="#E6DEC8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#E6DEC8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F9A74"/>
+      <stop offset="0.5" stop-color="#6B7FA0"/>
+      <stop offset="1" stop-color="#8A6696"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9CED4"/>
+      <stop offset="1" stop-color="#A9B0B8"/>
+    </linearGradient>
+    <linearGradient id="perch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B98F66"/>
+      <stop offset="1" stop-color="#8E6A47"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8CDB4"/>
+      <stop offset="1" stop-color="#BFB296"/>
+    </linearGradient>
+  </defs>
+
+  <!-- aviary interior -->
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect x="120" y="18" width="560" height="6" rx="3" fill="#F4EEDC"/>
+  <!-- ventilation slats -->
+  <g stroke="#1A1D21" stroke-width="6" stroke-linecap="round" opacity="0.7">
+    <path d="M70 110h150M70 128h150M70 146h150M70 164h150M70 182h150"/>
+  </g>
+  <!-- mesh panel on the right -->
+  <g stroke="#E6DEC8" stroke-opacity="0.08" stroke-width="2">
+    <path d="M640 60v420M670 60v420M700 60v420M730 60v420M760 60v420"/>
+    <path d="M620 90h180M620 130h180M620 170h180M620 210h180M620 250h180M620 290h180M620 330h180M620 370h180M620 410h180M620 450h180"/>
+  </g>
+  <!-- floor bedding -->
+  <path d="M0 520 Q200 500 400 512 T800 506 V600 H0Z" fill="url(#floor)"/>
+  <g fill="#A8987A" opacity="0.6">
+    <circle cx="80" cy="548" r="4"/><circle cx="150" cy="566" r="3"/><circle cx="260" cy="540" r="4"/>
+    <circle cx="390" cy="572" r="3"/><circle cx="520" cy="548" r="4"/><circle cx="640" cy="566" r="3"/><circle cx="730" cy="540" r="4"/>
+  </g>
+
+  <!-- perch -->
+  <rect x="150" y="430" width="500" height="24" rx="12" fill="url(#perch)"/>
+  <rect x="190" y="454" width="16" height="66" fill="#8E6A47"/>
+  <rect x="594" y="454" width="16" height="66" fill="#8E6A47"/>
+
+  <!-- pigeon shadow on wall -->
+  <ellipse cx="450" cy="438" rx="150" ry="10" fill="#000" opacity="0.25"/>
+
+  <!-- tail -->
+  <path d="M560 330 L690 310 Q702 312 700 326 L694 348 Q690 356 680 356 L572 362 Z" fill="#8F969F"/>
+  <path d="M664 314 L676 356" stroke="#3E434A" stroke-width="12"/>
+
+  <!-- legs -->
+  <g stroke="#C98B8B" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M410 396 L404 432 M404 432 l-16 2 M404 432 l4 6"/>
+    <path d="M452 398 L450 432 M450 432 l-16 2 M450 432 l4 6"/>
+  </g>
+
+  <!-- body -->
+  <path d="M322 236 C292 272 286 336 318 378 C350 418 428 420 490 398 L600 350 C612 344 610 330 596 328 L520 318 C500 272 444 238 384 234 Z" fill="url(#body)"/>
+  <!-- iridescent neck -->
+  <path d="M314 242 C298 272 300 306 320 330 C346 308 366 276 372 244 C352 232 330 232 314 242 Z" fill="url(#neck)" opacity="0.9"/>
+  <!-- wing -->
+  <path d="M362 292 C428 268 528 290 604 336 C546 362 452 378 384 364 C362 344 354 314 362 292 Z" fill="#A0A7B0"/>
+  <path d="M362 292 C428 268 528 290 604 336" fill="none" stroke="#D6DADF" stroke-width="3" opacity="0.7"/>
+  <!-- wing bars -->
+  <path d="M432 298 C452 318 462 342 456 366" fill="none" stroke="#3E434A" stroke-width="11" stroke-linecap="round"/>
+  <path d="M480 304 C498 322 506 344 502 364" fill="none" stroke="#3E434A" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- head -->
+  <circle cx="334" cy="212" r="37" fill="#B4BAC2"/>
+  <!-- beak + cere -->
+  <path d="M300 206 L264 216 L300 224 Z" fill="#3A3F45"/>
+  <ellipse cx="302" cy="204" rx="8" ry="5" fill="#F4F1EA"/>
+  <!-- eye -->
+  <circle cx="324" cy="202" r="8" fill="#E58E3C"/>
+  <circle cx="323" cy="202" r="4" fill="#111"/>
+  <circle cx="321" cy="200" r="1.6" fill="#fff"/>
+</svg>

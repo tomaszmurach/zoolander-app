@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Siano łąkowe premium, 1 kg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="hay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2CD94"/>
+      <stop offset="1" stop-color="#C7AA66"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="486" rx="240" ry="20" fill="#1A1D21" opacity="0.12"/>
+
+  <!-- bale -->
+  <rect x="200" y="200" width="400" height="276" rx="40" fill="url(#hay)"/>
+  <g stroke="#B39352" stroke-width="4" stroke-linecap="round" opacity="0.75">
+    <path d="M226 236 L300 226M320 248 L410 232M430 240 L520 230M540 252 L580 240"/>
+    <path d="M222 300 L292 288M318 310 L402 296M436 300 L512 290M536 312 L584 300"/>
+    <path d="M226 362 L310 350M330 372 L420 358M444 364 L520 352M540 374 L584 362"/>
+    <path d="M228 424 L296 414M322 436 L408 422M430 428 L512 418M534 440 L580 428"/>
+  </g>
+  <g stroke="#F1E2B6" stroke-width="3" stroke-linecap="round" opacity="0.8">
+    <path d="M250 270 L330 262M380 276 L470 264M500 282 L570 272M260 394 L340 384M400 402 L480 392"/>
+  </g>
+  <!-- straws sticking out -->
+  <g stroke="#CDB273" stroke-width="5" stroke-linecap="round">
+    <path d="M214 214 L176 188M236 204 L222 168M576 212 L612 184M560 200 L580 166M206 456 L170 476M594 458 L630 478"/>
+  </g>
+
+  <!-- ties -->
+  <rect x="282" y="196" width="22" height="284" rx="4" fill="#1A1D21"/>
+  <rect x="496" y="196" width="22" height="284" rx="4" fill="#1A1D21"/>
+
+  <!-- tag -->
+  <rect x="330" y="300" width="140" height="84" rx="12" fill="#1A1D21"/>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3" fill="#E6DEC8">ZOOLANDER</text>
+  <text x="400" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17" fill="#FFFFFF">Siano łąkowe</text>
+  <text x="400" y="376" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E6DEC8">premium · 1 kg</text>
+</svg>

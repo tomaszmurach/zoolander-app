@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Zestaw startowy dla gryzoni">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2AE84"/>
+      <stop offset="1" stop-color="#B08A60"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E3ECF0"/>
+      <stop offset="0.4" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D4E0E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="512" rx="230" ry="18" fill="#1A1D21" opacity="0.12"/>
+
+  <!-- back flap -->
+  <path d="M250 330 L290 290 H510 L550 330 Z" fill="#272B31"/>
+
+  <!-- water bottle -->
+  <rect x="486" y="120" width="52" height="190" rx="22" fill="url(#glass)" stroke="#C9D3D8" stroke-width="2"/>
+  <rect x="490" y="190" width="44" height="116" rx="18" fill="#BFD9E5" opacity="0.7"/>
+  <rect x="494" y="306" width="36" height="26" rx="4" fill="#8D959E"/>
+
+  <!-- hay -->
+  <g stroke="#C9AE6A" stroke-width="5" stroke-linecap="round">
+    <path d="M410 330 L392 262M424 330 L430 252M436 330 L460 268M402 330 L370 276M446 330 L478 290"/>
+  </g>
+  <g stroke="#A88E4E" stroke-width="4" stroke-linecap="round">
+    <path d="M416 330 L412 270M430 330 L448 262M394 330 L380 290"/>
+  </g>
+
+  <!-- wooden house -->
+  <path d="M268 330 V264 Q268 246 286 246 H368 Q386 246 386 264 V330 Z" fill="url(#wood)"/>
+  <path d="M300 330 V300 Q300 278 327 278 Q354 278 354 300 V330 Z" fill="#6E5238"/>
+  <path d="M268 262 H386" stroke="#9C7750" stroke-width="3"/>
+
+  <!-- box front -->
+  <rect x="250" y="330" width="300" height="180" rx="10" fill="#1A1D21"/>
+  <path d="M250 330 H550" stroke="#343A42" stroke-width="6"/>
+  <rect x="290" y="370" width="220" height="104" rx="12" fill="#E6DEC8"/>
+  <text x="400" y="404" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="4" fill="#525866">ZOOLANDER</text>
+  <text x="400" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#1A1D21">ZESTAW STARTOWY</text>
+  <text x="400" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#525866">dla gryzoni · 6 elementów</text>
+
+  <!-- bowl in front -->
+  <path d="M560 470 H660 L650 506 Q648 514 640 514 H580 Q572 514 570 506 Z" fill="#5E7579"/>
+  <ellipse cx="610" cy="470" rx="50" ry="10" fill="#728B90"/>
+  <ellipse cx="610" cy="472" rx="40" ry="6" fill="#4C6064"/>
+</svg>

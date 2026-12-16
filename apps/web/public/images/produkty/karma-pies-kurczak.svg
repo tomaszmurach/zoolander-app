@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Karma dla psa — Kurczak, 5 kg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1F2327"/>
+      <stop offset="0.5" stop-color="#30353C"/>
+      <stop offset="1" stop-color="#1A1D21"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="528" rx="180" ry="18" fill="#1A1D21" opacity="0.12"/>
+
+  <!-- bag -->
+  <path d="M284 118 H516 L530 148 V496 Q530 522 504 522 H296 Q270 522 270 496 V148 Z" fill="url(#bag)"/>
+  <rect x="284" y="98" width="232" height="30" rx="5" fill="#343A42"/>
+  <g stroke="#1A1D21" stroke-width="3" opacity="0.8">
+    <path d="M300 102v22M318 102v22M336 102v22M354 102v22M372 102v22M390 102v22M408 102v22M426 102v22M444 102v22M462 102v22M480 102v22M498 102v22"/>
+  </g>
+  <path d="M296 150 V496" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="10"/>
+
+  <text x="400" y="182" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5" fill="#E6DEC8">ZOOLANDER</text>
+  <text x="400" y="204" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#E6DEC8" opacity="0.8">2.0</text>
+
+  <!-- label -->
+  <rect x="302" y="226" width="196" height="186" rx="16" fill="#E6DEC8"/>
+  <!-- drumstick icon -->
+  <g transform="translate(400 288) rotate(-35)">
+    <ellipse cx="0" cy="-8" rx="26" ry="30" fill="#C98B4F"/>
+    <ellipse cx="-6" cy="-16" rx="9" ry="11" fill="#E0A869" opacity="0.8"/>
+    <rect x="-5" y="18" width="10" height="26" rx="4" fill="#F7F7F5"/>
+    <circle cx="-7" cy="46" r="7" fill="#F7F7F5"/>
+    <circle cx="7" cy="46" r="7" fill="#F7F7F5"/>
+  </g>
+  <text x="400" y="368" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="2" fill="#1A1D21">KURCZAK</text>
+  <text x="400" y="394" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#525866">Karma dla psa</text>
+
+  <rect x="352" y="438" width="96" height="36" rx="18" fill="none" stroke="#E6DEC8" stroke-width="2"/>
+  <text x="400" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17" fill="#E6DEC8">5 kg</text>
+
+  <!-- kibble -->
+  <g fill="#A97B4F">
+    <ellipse cx="236" cy="512" rx="14" ry="10"/>
+    <ellipse cx="214" cy="524" rx="12" ry="9" fill="#8C6440"/>
+    <ellipse cx="256" cy="528" rx="11" ry="8"/>
+    <ellipse cx="566" cy="516" rx="13" ry="9" fill="#8C6440"/>
+    <ellipse cx="588" cy="528" rx="11" ry="8"/>
+  </g>
+</svg>

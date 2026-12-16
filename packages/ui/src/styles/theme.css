@@ -1,0 +1,92 @@
+/*
+ * Zoolander 2.0 design tokens (Tailwind CSS v4).
+ *
+ * Import after `@import "tailwindcss";` in the consuming app, e.g.
+ *   @import "@zoolander/ui/theme.css";
+ *
+ * Utility names generated from these tokens:
+ *   bg-surface / bg-surface-soft / border-line        white motive
+ *   bg-charcoal / bg-charcoal-hover / border-charcoal-line   Zwierzakomat hardware
+ *   text-ink / text-ink-muted                          typography colors
+ *   text-led / border-led                              warm LED highlight
+ *   bg-locker / text-locker                            locker status green
+ *   font-sans (Inter) / font-serif (Cormorant Garamond)
+ */
+
+@theme inline {
+  /* Fonts: CSS variables are injected by next/font on <html>. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", ui-serif, Georgia, serif;
+}
+
+@theme {
+  /* Light surfaces — white motive */
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7f7f5;
+  --color-line: #e4e6ea;
+
+  /* Primary brand — Zwierzakomat matte charcoal */
+  --color-charcoal: #1a1d21;
+  --color-charcoal-hover: #272b31;
+  --color-charcoal-line: #343a42;
+
+  /* Text */
+  --color-ink: #1a1d21;
+  --color-ink-muted: #525866;
+
+  /* Functional accents */
+  --color-led: #e6dec8;
+  --color-locker: #22c55e;
+  --color-live: #ef4444;
+  --color-danger: #dc2626;
+
+  /* Shape & depth */
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(26 29 33 / 0.04), 0 8px 24px -12px rgb(26 29 33 / 0.12);
+  --shadow-float: 0 -1px 0 rgb(26 29 33 / 0.04), 0 -12px 32px -16px rgb(26 29 33 / 0.18);
+
+  /* Motion */
+  --animate-pulse-dot: pulse-dot 1.6s ease-in-out infinite;
+  --animate-cam-drift: cam-drift 22s ease-in-out infinite alternate;
+  --animate-cam-scan: cam-scan 6s linear infinite;
+  --animate-progress-fill: progress-fill 1.9s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+
+  @keyframes progress-fill {
+    0% {
+      transform: scaleX(0.04);
+    }
+    100% {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes cam-drift {
+    0% {
+      transform: scale(1.06) translate(0, 0);
+    }
+    100% {
+      transform: scale(1.12) translate(-2%, -1.5%);
+    }
+  }
+
+  @keyframes cam-scan {
+    0% {
+      transform: translateY(-120%);
+    }
+    100% {
+      transform: translateY(900%);
+    }
+  }
+
+  @keyframes pulse-dot {
+    0%,
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.45;
+      transform: scale(0.8);
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Smakołyki dla królika — Marchewka">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFEEEA"/>
+    </radialGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E9EEF0" stop-opacity="0.35"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#DDE4E7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="carrot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E58E3C"/>
+      <stop offset="1" stop-color="#CF7428"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="518" rx="220" ry="18" fill="#1A1D21" opacity="0.12"/>
+
+  <!-- jar contents -->
+  <g>
+    <path d="M330 494 L350 300 L368 494 Z" fill="url(#carrot)"/>
+    <path d="M372 494 L398 270 L420 494 Z" fill="url(#carrot)"/>
+    <path d="M424 494 L448 310 L468 494 Z" fill="url(#carrot)"/>
+    <g stroke="#B9601E" stroke-width="3" opacity="0.6"><path d="M346 340h10M352 390h10M392 320h12M396 380h14M444 360h10M448 420h12"/></g>
+    <g fill="#5E9C4E">
+      <path d="M350 300 C340 278 344 262 350 254 C356 262 360 278 350 300 Z"/>
+      <path d="M398 270 C384 248 388 230 398 220 C408 230 412 248 398 270 Z"/>
+      <path d="M448 310 C438 290 442 274 448 266 C454 274 458 290 448 310 Z"/>
+    </g>
+  </g>
+  <!-- jar glass -->
+  <rect x="300" y="206" width="200" height="300" rx="28" fill="url(#jar)" stroke="#C9D3D8" stroke-width="3"/>
+  <path d="M322 240 V470" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <!-- lid -->
+  <rect x="290" y="168" width="220" height="48" rx="10" fill="#1A1D21"/>
+  <path d="M306 176v32M326 176v32M346 176v32M366 176v32M386 176v32M406 176v32M426 176v32M446 176v32M466 176v32M486 176v32" stroke="#343A42" stroke-width="4"/>
+  <!-- label -->
+  <rect x="322" y="380" width="156" height="86" rx="12" fill="#E6DEC8"/>
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3" fill="#525866">ZOOLANDER</text>
+  <text x="400" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#1A1D21">MARCHEWKA</text>
+  <text x="400" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#525866">smakołyki · 150 g</text>
+
+  <!-- loose carrots -->
+  <path d="M548 506 L640 490 L640 514 Z" fill="url(#carrot)"/>
+  <path d="M640 490 C656 480 668 482 674 488 C664 496 652 500 640 501 Z" fill="#5E9C4E"/>
+  <path d="M566 476 L646 462 L646 482 Z" fill="url(#carrot)"/>
+  <path d="M646 462 C660 452 672 454 676 460 C668 468 656 472 646 472 Z" fill="#5E9C4E"/>
+</svg>
