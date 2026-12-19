@@ -1,9 +1,10 @@
-import { Badge, buttonClasses, Card, LiveStreamMockup, SectionHeader, type LiveCameraSource } from "@zoolander/ui";
+import { Badge, buttonClasses, Card, SectionHeader, type LiveCameraSource } from "@zoolander/ui";
 import { Ban, ChevronRight, Clock, HeartPulse, House, Leaf, MapPin, Store, Warehouse } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AnimalActions } from "@/components/animal/animal-actions";
+import { AnimalLiveView } from "@/components/animal/animal-live-view";
 import { AnimalCard } from "@/components/catalog/animal-card";
 import { Price } from "@/components/catalog/price";
 import {
@@ -120,7 +121,7 @@ export default async function AnimalPage({ params }: AnimalPageProps) {
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] lg:gap-12">
         {/* Viewer */}
         <div className="lg:sticky lg:top-24">
-          <LiveStreamMockup
+          <AnimalLiveView
             animalName={animal.name}
             lockerNumber={pickup.number}
             unitLabel={pickup.unitLabel}

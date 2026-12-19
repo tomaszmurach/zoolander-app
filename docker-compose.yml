@@ -4,6 +4,13 @@ services:
       context: .
       dockerfile: Dockerfile
     image: zoolander-web:latest
+    environment:
+      # Live camera relay (see .env.example). Empty CAMERA_URL = simulated feed.
+      CAMERA_URL: ${CAMERA_URL:-}
+      CAMERA_USER: ${CAMERA_USER:-}
+      CAMERA_PASSWORD: ${CAMERA_PASSWORD:-}
+      CAMERA_STREAM_PATH: ${CAMERA_STREAM_PATH:-}
+      CAMERA_SNAPSHOT_PATH: ${CAMERA_SNAPSHOT_PATH:-}
     restart: unless-stopped
     expose:
       - "3000"
