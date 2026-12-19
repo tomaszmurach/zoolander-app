@@ -8,7 +8,7 @@ A clickable, frontend-only mockup of the **Zoolander 2.0** online pet store and 
 - **Local browser state.** The cart, the applied promo code, the delivery/payment choices and placed orders are stored in the visitor's browser (`localStorage`, via a Zustand store). Each visitor sees their own copy, starting from pre-seeded demo data (animals, products, orders `#101`, `#91`, `#10`).
 - **Demo promo code:** `ZOO2026` gives 10% off the products subtotal (delivery is not discounted).
 - **Reset:** the discreet *Resetuj demo* button in the footer restores the cart and orders to the seeded state.
-- **Simulated features:** payment processing, the order QR code and the animal live camera view are mockups. Nothing is charged or sent anywhere.
+- **Simulated features:** payment processing and the order QR code are mockups. Nothing is charged or sent anywhere. The animal live view shows a real IP camera on *Kamera 01* when one is configured (see [Live Camera](#live-camera)); otherwise it is simulated too.
 
 ## Project Structure
 
@@ -133,12 +133,33 @@ docker compose up -d --build
 docker compose down
 ```
 
+## Live Camera
+
+*Kamera 01* on every animal page can show a real IP camera (tested with an **Edimax IC-3115W**). Set it in `.env` (Docker) or `apps/web/.env.local` (`pnpm dev`):
+
+```bash
+CAMERA_URL=http://192.168.137.149   # camera address as seen from the server
+CAMERA_USER=admin                   # the camera's web login
+CAMERA_PASSWORD=...
+# CAMERA_STREAM_PATH=/mjpg/video.mjpg   # defaults fit the IC-3115W
+# CAMERA_SNAPSHOT_PATH=/snapshot.jpg
+```
+
+Then `docker compose up -d` (no rebuild needed). With `CAMERA_URL` empty the simulated feed is used.
+
+How it works:
+
+- The Next.js server opens **one** connection to the camera's MJPEG stream (`/api/camera/stream`) and copies each frame to every viewer, so a projector and a class of phones don't overload the camera. The connection closes a few seconds after the last viewer leaves and reconnects automatically if it drops.
+- The camera login stays on the server; the browser only talks to the app over HTTPS, which also avoids mixed-content blocking of the camera's plain HTTP.
+- `/api/camera/snapshot` returns a single JPEG (used as a reachability check before streaming); `/api/camera/status` reports whether a camera is configured and the relay's health, which the viewer polls to show *Utracono połączenie z kamerą* when frames stop.
+- Viewers must reach the **server**, not the camera: only the machine running the app needs to be on the camera's network.
+
 ## Future Live-Stream Integration
 
-The animal detail page (`apps/web/src/app/zwierzeta/[slug]/page.tsx`) renders `LiveStreamMockup` from [`packages/ui/src/components/live-stream-mockup.tsx`](packages/ui/src/components/live-stream-mockup.tsx). Today it shows a simulated feed (still frame, live clock, telemetry badges, demo notice). It is built so a real camera service can be connected without changing the page layout:
+The animal detail page (`apps/web/src/app/zwierzeta/[slug]/page.tsx`) renders `LiveStreamMockup` from [`packages/ui/src/components/live-stream-mockup.tsx`](packages/ui/src/components/live-stream-mockup.tsx). Without a camera it shows a simulated feed (still frame, live clock, telemetry badges, demo notice); the IP camera above is wired in through `AnimalLiveView` (`apps/web/src/components/animal/`) using `renderStream`. Other camera services can be connected the same way without changing the page layout:
 
 - **`streamUrl?: string`**: a stream URL; when set, a native `<video>` replaces the simulated feed and the demo notice is hidden.
-- **`cameras?: LiveCameraSource[]`**: the camera list (`id`, `label`, `posterSrc`, optional per-camera `streamUrl`). Defaults to *Kamera 01 — Boks* and *Kamera 02 — Wybieg*.
+- **`cameras?: LiveCameraSource[]`**: the camera list (`id`, `label`, `posterSrc`, optional per-camera `streamUrl`, `qualityLabel` and `hasAudio`). Defaults to *Kamera 01 — Boks* and *Kamera 02 — Wybieg*.
 - **`renderStream?: (ctx: LiveStreamRenderContext) => ReactNode`**: for players that need more than `<video src>` (HLS.js, WebRTC, a vendor SDK). The context provides `camera`, `streamUrl`, `muted`, `reconnectKey`, `className` and the `onReady()` / `onError()` callbacks that drive the connecting and error overlays.
 - **`onCameraChange?: (camera: LiveCameraSource) => void`**: called when the viewer switches cameras, e.g. to request a stream token or log analytics.
 - **`telemetry?: TelemetryData`**: real box readings (`temperatureC`, `humidityPct`, `freshAir`, `waterOk`, `daylight`) can replace the demo values.

@@ -10,5 +10,10 @@
 		-Server
 	}
 
+	# Live camera MJPEG: pass every frame through immediately, never buffer.
+	reverse_proxy /api/camera/stream web:3000 {
+		flush_interval -1
+	}
+
 	reverse_proxy web:3000
 }

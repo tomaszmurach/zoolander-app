@@ -54,6 +54,10 @@ export interface LiveCameraSource {
   posterFocus?: string;
   /** Per-camera stream; falls back to the component-level `streamUrl`. */
   streamUrl?: string;
+  /** Resolution badge in the bottom-right corner. Defaults to "HD 1080p". */
+  qualityLabel?: string;
+  /** Whether the camera delivers sound. When false the mute control and badge are hidden. Defaults to true. */
+  hasAudio?: boolean;
 }
 
 export type LiveStreamTab = "photo" | "live";
@@ -177,6 +181,7 @@ export function LiveStreamMockup({
 
   const camera = cameraList.find((c) => c.id === cameraId) ?? firstCamera;
   const activeStreamUrl = camera.streamUrl ?? streamUrl;
+  const hasAudio = camera.hasAudio ?? true;
   const resolvedNotice = notice === undefined ? (activeStreamUrl ? null : DEFAULT_NOTICE) : notice;
   const lockerLabel = `${unitLabel} #${lockerNumber}`;
 
@@ -411,7 +416,7 @@ export function LiveStreamMockup({
               </span>
               <span className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[0.6875rem] text-white/75">
                 <Wifi aria-hidden="true" className="size-3.5 text-locker" />
-                HD 1080p
+                {camera.qualityLabel ?? "HD 1080p"}
               </span>
             </div>
 
@@ -443,7 +448,7 @@ export function LiveStreamMockup({
                 </button>
               </div>
             )}
-            {muted && !connecting && !activeStreamError && (
+            {hasAudio && muted && !connecting && !activeStreamError && (
               <span className="pointer-events-none absolute top-14 right-3 inline-flex items-center gap-1 rounded-full bg-black/45 px-2 py-0.5 text-[0.625rem] font-medium text-white/80 backdrop-blur-sm">
                 <VolumeX aria-hidden="true" className="size-3" />
                 Wyciszono
@@ -486,16 +491,18 @@ export function LiveStreamMockup({
             })}
           </div>
           <div className="flex items-center gap-0.5">
-            <button
-              type="button"
-              className={controlButton}
-              onClick={() => setMuted((m) => !m)}
-              aria-pressed={!muted}
-              aria-label={muted ? "Włącz dźwięk" : "Wycisz"}
-              title={muted ? "Włącz dźwięk" : "Wycisz"}
-            >
-              {muted ? <VolumeX aria-hidden="true" /> : <Volume2 aria-hidden="true" />}
-            </button>
+            {hasAudio && (
+              <button
+                type="button"
+                className={controlButton}
+                onClick={() => setMuted((m) => !m)}
+                aria-pressed={!muted}
+                aria-label={muted ? "Włącz dźwięk" : "Wycisz"}
+                title={muted ? "Włącz dźwięk" : "Wycisz"}
+              >
+                {muted ? <VolumeX aria-hidden="true" /> : <Volume2 aria-hidden="true" />}
+              </button>
+            )}
             <button
               type="button"
               className={controlButton}
